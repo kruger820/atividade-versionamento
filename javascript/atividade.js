@@ -14,7 +14,19 @@ let desconto=0;
 if (resultado >100){
     desconto = resultado * 0.10;
 console.log("Desconto Apicado:", desconto)
-console.log("Valor Final:", resultado * 0.90)
+
 }
 else desconto=0
+
+let frete=0
+
+if (resultado > 150)
+    frete=0
+
+else frete=15
+
+let= valorFinal = resultado - desconto + frete;
+
+console.log("Frete:", frete)
+console.log("Valor Final:", valorFinal)
 
